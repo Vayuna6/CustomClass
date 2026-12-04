@@ -7,6 +7,7 @@ public class WubbleDaycare{
    private int amountOfFood;
    private double budget;
    private int numbToys;
+   private Wubble Jana;
 
    
    //constructor
@@ -64,7 +65,24 @@ public class WubbleDaycare{
       System.out.println("You now have $" + budget + " left in the budget");
       }
       
+      public static void printDaycares() {
+      System.out.println("You have 10 daycares");
+      }
       
+      public String toString() {
+      return name + " " + numbOfWubbles + " " + WubbleCloseTime + " " + beenFed + " " + amountOfFood + " " + budget + " " + numbToys;
+      
+      }
+      
+      //getter
+      public int getNumWubbles() {
+      return numbOfWubbles;
+      }
+      
+      // setter
+      public void setCloseTime(String closeTime){
+      this.WubbleCloseTime = closeTime;
+      }
       
       
       
