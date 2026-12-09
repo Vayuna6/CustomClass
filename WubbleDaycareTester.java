@@ -9,6 +9,6 @@ public class WubbleDaycareTester {
    System.out.println(daycare1);
    System.out.println(daycare2);
    System.out.println(daycare3);
-   // testing 
+   // testing 2
    }
 }
